@@ -1,0 +1,13 @@
+body {
+  background-color: lightgrey;
+}
+
+.container {
+  display: flex;
+  background-color: whitesmoke;
+flex direction: row;
+justify-content: space-between;
+padding: 2px;
+}
+
+
